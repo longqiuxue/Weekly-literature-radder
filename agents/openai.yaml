@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weekly Literature Radder"
+  short_description: "Weekly literature radar workflow"
+  default_prompt: "Use $weekly-literature-radder to run or adapt my weekly literature radar for a new topic."
