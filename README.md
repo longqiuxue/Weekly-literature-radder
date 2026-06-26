@@ -146,10 +146,21 @@ Use $weekly-literature-radder to create a weekly Codex automation that scans new
 - Google Scholar
 - arXiv
 - Semantic Scholar
+- Zenodo
 - Academia.edu
 - NCPSSD 期刊索引
 - Digital Humanities Quarterly
 - 出版社页面和 DOI 页面
+
+海外数据库和出版社平台包括：
+
+- Web of Science
+- Scopus
+- JSTOR
+- Project MUSE
+- Oxford Academic
+- Cambridge Core
+- Brill
 
 月度或补漏来源包括：
 
@@ -158,7 +169,7 @@ Use $weekly-literature-radder to create a weekly Codex automation that scans new
 - 万方数据
 - 维普中文期刊服务平台
 
-如果某个来源有登录限制、付费墙、验证码、反爬限制或只能看到元数据，Codex 应在报告或流程日志中说明，不会绕过限制。
+如果某个来源有登录限制、付费墙、机构访问限制、验证码、反爬限制或只能看到元数据，Codex 应在报告或流程日志中说明，不会绕过限制。
 
 ## 输出文件
 

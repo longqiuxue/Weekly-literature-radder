@@ -79,10 +79,21 @@ Common required sources:
 - Google Scholar metadata or accessible pages
 - arXiv
 - Semantic Scholar
+- Zenodo: `https://zenodo.org/`
 - Academia.edu or accessible Academia pages
 - NCPSSD journal index: `https://www.ncpssd.org/journal/index`
 - Digital Humanities Quarterly: `https://dhq.digitalhumanities.org/`
 - publisher pages and DOI pages
+
+Common overseas database and publisher platforms:
+
+- Web of Science: `https://www.webofscience.com/`
+- Scopus: `https://www.scopus.com/`
+- JSTOR: `https://www.jstor.org/`
+- Project MUSE: `https://muse.jhu.edu/`
+- Oxford Academic: `https://academic.oup.com/`
+- Cambridge Core: `https://www.cambridge.org/core`
+- Brill: `https://brill.com/`
 
 Common monthly or backfill sources:
 
@@ -91,7 +102,7 @@ Common monthly or backfill sources:
 - Wanfang Data: `https://www.wanfangdata.com.cn/`
 - CQVIP: `https://www.cqvip.com/`
 
-For Google Scholar, Academia.edu, CNKI, Wanfang, CQVIP, and subscription journals, use only accessible metadata, abstracts, tables of contents, DOI pages, publisher pages, and open access full text. If full text requires subscription, institutional access, login, or purchase, mark the judgment as abstract-only or metadata-only.
+For Google Scholar, Academia.edu, Web of Science, Scopus, JSTOR, Project MUSE, Oxford Academic, Cambridge Core, Brill, CNKI, Wanfang, CQVIP, and subscription journals, use only accessible metadata, abstracts, tables of contents, DOI pages, publisher pages, and open access full text. If full text requires subscription, institutional access, login, or purchase, mark the judgment as abstract-only or metadata-only.
 
 ## Scan Cadence
 
@@ -148,7 +159,7 @@ For each recommended paper include:
 - citation relation
 - recommended action: `Read now`, `Add to related work`, `Consider for baseline comparison`, or `Monitor only`
 
-Every listed paper should include a `Link` when available. Prefer DOI URLs, then publisher pages, arXiv, ACL Anthology, PubMed, Semantic Scholar, DHQ, DSH, NCPSSD, Academia.edu, CNKI, Wanfang, CQVIP, Google Scholar result pages, or other legal metadata pages. If no reliable link is found, write `Link: needs verification`.
+Every listed paper should include a `Link` when available. Prefer DOI URLs, then publisher pages, arXiv, ACL Anthology, PubMed, Semantic Scholar, Zenodo, DHQ, DSH, Web of Science, Scopus, JSTOR, Project MUSE, Oxford Academic, Cambridge Core, Brill, NCPSSD, Academia.edu, CNKI, Wanfang, CQVIP, Google Scholar result pages, or other legal metadata pages. If no reliable link is found, write `Link: needs verification`.
 
 Never fabricate DOI, venue, authors, year, page numbers, citation relations, links, access status, or source coverage. Mark incomplete information as `needs verification`.
 
